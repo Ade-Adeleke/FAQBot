@@ -1,0 +1,38 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated data files
+data/faq_index.faiss
+data/chunks_metadata.json
+data/index_stats.json
+
+# Test outputs
+test_response.json
+vacation_response.json
+remote_response.json
+vacation_evaluation.json
+
+# Logs
+*.log

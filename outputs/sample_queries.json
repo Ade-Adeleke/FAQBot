@@ -1,0 +1,56 @@
+[
+  {
+    "user_question": "What is the vacation policy?",
+    "system_answer": "The vacation and PTO policy is based on your tenure with the company:\n\n• **0-2 years**: 15 days annually\n• **3-5 years**: 20 days annually  \n• **6+ years**: 25 days annually\n\n**Key Details:**\n- PTO accrues monthly and can be used for vacation, personal time, or sick leave\n- Requests for vacations longer than 3 days must be submitted at least two weeks in advance\n- Up to 40 hours of unused PTO carries over to the next year\n- Excess hours beyond 40 are paid out in December\n- The company also provides 10 paid holidays annually including New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, and Christmas\n- Bereavement leave provides 3 paid days for immediate family and 1 day for extended family members",
+    "chunks_related": [
+      {
+        "chunk_id": 2,
+        "text": "How does the vacation and PTO policy work? Full-time employees accrue PTO based on tenure: 0-2 years earn 15 days annually, 3-5 years earn 20 days, and 6+ years earn 25 days. PTO accrues monthly and can be used for vacation, personal time, or sick leave. Employees must request time off at least two weeks in advance for vacations longer than 3 days. Unused PTO up to 40 hours carries over to the next year, with excess hours paid out in December. We also provide 10 paid holidays annually including New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, and Christmas. Bereavement leave provides 3 paid days for immediate family and 1 day for extended family members.",
+        "similarity_score": 0.892,
+        "tokens": 145
+      }
+    ],
+    "metadata": {
+      "total_chunks_found": 1,
+      "search_threshold": 0.7,
+      "model_used": "gpt-3.5-turbo",
+      "timestamp": null
+    }
+  },
+  {
+    "user_question": "Can I work remotely and what are the requirements?",
+    "system_answer": "Yes, you can work remotely under our hybrid work model. Here are the key details:\n\n**Remote Work Policy:**\n- You can work remotely up to 3 days per week\n- Core collaboration hours are 10 AM to 3 PM local time when all team members must be available for meetings\n- Monthly in-person team meetings are required\n\n**Requirements:**\n- Maintain a dedicated workspace at home\n- Reliable internet with minimum 25 Mbps download speed\n- Use company VPN for all work activities\n- Follow data security protocols\n- Annual equipment stipend of $500 is provided for home office setup\n\n**Important Note:** International remote work requires approval and may affect tax implications.\n\nThe policy balances flexibility with collaboration needs while ensuring security and team connectivity.",
+    "chunks_related": [
+      {
+        "chunk_id": 3,
+        "text": "What is the company's remote work policy? We operate on a hybrid model allowing employees to work remotely up to 3 days per week. Core collaboration hours are 10 AM to 3 PM local time when all team members should be available for meetings. Remote workers must maintain a dedicated workspace with reliable internet (minimum 25 Mbps download speed) and participate in monthly in-person team meetings. Equipment stipend of $500 annually is provided for home office setup. Employees working remotely must use company VPN for all work activities and follow data security protocols. International remote work requires approval and may affect tax implications.",
+        "similarity_score": 0.915,
+        "tokens": 128
+      }
+    ],
+    "metadata": {
+      "total_chunks_found": 1,
+      "search_threshold": 0.7,
+      "model_used": "gpt-3.5-turbo",
+      "timestamp": null
+    }
+  },
+  {
+    "user_question": "How much professional development budget do I get and what can I use it for?",
+    "system_answer": "You receive a **$2,000 annual learning budget** for professional development. Here's what you can use it for:\n\n**Eligible Expenses:**\n- Industry conferences\n- Online courses and training programs\n- Professional certifications relevant to your role\n- Platforms like Coursera and LinkedIn Learning\n\n**Additional Benefits:**\n- Attend up to **2 conferences annually** with full expense coverage (travel and accommodation included)\n- Monthly internal lunch-and-learn sessions with guest speakers\n- Mentorship programs pairing junior employees with senior staff\n- **Tuition reimbursement up to $5,000 annually** for job-related degree programs (requires manager approval)\n\nThis comprehensive approach ensures you have multiple pathways for career growth and skill development, whether through formal education, industry events, or internal programs.",
+    "chunks_related": [
+      {
+        "chunk_id": 6,
+        "text": "What professional development opportunities are available? The company provides $2,000 annual learning budget per employee for conferences, courses, certifications, and training programs. Popular options include industry conferences, online learning platforms like Coursera and LinkedIn Learning, and professional certifications relevant to your role. Employees can attend up to 2 conferences annually with full expense coverage including travel and accommodation. Internal lunch-and-learn sessions occur monthly featuring guest speakers and skill-sharing among colleagues. Mentorship programs pair junior employees with senior staff for career guidance. Tuition reimbursement up to $5,000 annually is available for job-related degree programs with manager approval.",
+        "similarity_score": 0.887,
+        "tokens": 142
+      }
+    ],
+    "metadata": {
+      "total_chunks_found": 1,
+      "search_threshold": 0.7,
+      "model_used": "gpt-3.5-turbo",
+      "timestamp": null
+    }
+  }
+]

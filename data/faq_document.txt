@@ -1,0 +1,60 @@
+HR SaaS Company - Employee FAQ and Policy Guide
+
+EMPLOYEE ONBOARDING AND BENEFITS
+
+What is the standard onboarding process for new employees?
+New employees begin with a comprehensive 5-day onboarding program. Day 1 includes HR orientation, system access setup, and meeting your direct manager. Days 2-3 focus on department-specific training and shadowing experienced team members. Days 4-5 involve hands-on project work with mentorship support. All new hires receive their equipment package including laptop, monitor, and necessary software licenses on their first day. The onboarding checklist must be completed within the first two weeks, and HR conducts check-ins at 30, 60, and 90 days to ensure successful integration.
+
+What health insurance options are available to employees?
+We offer three comprehensive health insurance plans through BlueCross BlueShield. The Basic Plan covers essential medical services with a $2,000 deductible and 80% coverage after deductible. The Premium Plan features a $500 deductible with 90% coverage and includes dental and vision. The Executive Plan provides 100% coverage with no deductible and comprehensive wellness programs. All plans include mental health coverage, prescription benefits, and telehealth services. Employees can enroll during open enrollment in November or within 30 days of hire. Family coverage is available with additional premiums ranging from $200-800 monthly depending on the plan selected.
+
+How does the vacation and PTO policy work?
+Full-time employees accrue PTO based on tenure: 0-2 years earn 15 days annually, 3-5 years earn 20 days, and 6+ years earn 25 days. PTO accrues monthly and can be used for vacation, personal time, or sick leave. Employees must request time off at least two weeks in advance for vacations longer than 3 days. Unused PTO up to 40 hours carries over to the next year, with excess hours paid out in December. We also provide 10 paid holidays annually including New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, and Christmas. Bereavement leave provides 3 paid days for immediate family and 1 day for extended family members.
+
+REMOTE WORK AND OFFICE POLICIES
+
+What is the company's remote work policy?
+We operate on a hybrid model allowing employees to work remotely up to 3 days per week. Core collaboration hours are 10 AM to 3 PM local time when all team members should be available for meetings. Remote workers must maintain a dedicated workspace with reliable internet (minimum 25 Mbps download speed) and participate in monthly in-person team meetings. Equipment stipend of $500 annually is provided for home office setup. Employees working remotely must use company VPN for all work activities and follow data security protocols. International remote work requires approval and may affect tax implications.
+
+What are the office hours and dress code?
+Standard office hours are 8 AM to 6 PM Monday through Friday, with flexible start times between 7 AM and 10 AM. The office maintains a business casual dress code - no shorts, flip-flops, or overly casual attire. Client-facing roles require business professional attire on meeting days. The office provides free coffee, snacks, and catered lunch on Fridays. Parking is available in the adjacent garage with company-validated passes. The building has 24/7 keycard access for employees who need to work outside standard hours.
+
+PERFORMANCE AND CAREER DEVELOPMENT
+
+How does the performance review process work?
+Performance reviews occur quarterly with annual comprehensive evaluations. Quarterly reviews focus on goal progress, immediate feedback, and development opportunities. Annual reviews include 360-degree feedback, salary discussions, and career planning. Employees set 3-5 SMART goals each quarter aligned with department objectives. Performance ratings use a 5-point scale: Exceeds Expectations, Meets Expectations, Developing, Needs Improvement, and Unsatisfactory. Promotion considerations occur during annual reviews based on performance, skill development, and business needs. All reviews are documented in our HRIS system with employee access to historical records.
+
+What professional development opportunities are available?
+The company provides $2,000 annual learning budget per employee for conferences, courses, certifications, and training programs. Popular options include industry conferences, online learning platforms like Coursera and LinkedIn Learning, and professional certifications relevant to your role. Employees can attend up to 2 conferences annually with full expense coverage including travel and accommodation. Internal lunch-and-learn sessions occur monthly featuring guest speakers and skill-sharing among colleagues. Mentorship programs pair junior employees with senior staff for career guidance. Tuition reimbursement up to $5,000 annually is available for job-related degree programs with manager approval.
+
+COMPENSATION AND PAYROLL
+
+How is compensation structured and when are salary reviews conducted?
+Base salaries are benchmarked against industry standards using Radford and Glassdoor data, reviewed annually during performance evaluations. Merit increases typically range from 3-8% based on performance ratings and market conditions. Bonus eligibility varies by role: sales roles have commission structures, while other departments participate in annual profit-sharing bonuses. Stock options are granted to employees at Senior level and above, vesting over 4 years with a 1-year cliff. Salary bands are transparent within departments to ensure equity. Cost of living adjustments may be applied company-wide based on economic conditions and geographic location.
+
+What is the payroll schedule and how do I update my information?
+Employees are paid bi-weekly on alternating Fridays via direct deposit. Pay stubs are available through our ADP portal 24 hours before payday. To update banking information, tax withholdings, or personal details, log into the employee self-service portal or contact HR directly. Changes to direct deposit require a voided check and take effect the following pay period. Year-end tax documents (W-2s) are available electronically by January 31st. Expense reimbursements are processed within 5 business days when submitted with proper receipts through our Concur system.
+
+TECHNOLOGY AND SECURITY
+
+What technology equipment and software do employees receive?
+All employees receive a laptop (MacBook Pro or Dell XPS based on role requirements), external monitor, keyboard, mouse, and necessary software licenses. Developers receive additional RAM and processing power configurations. Sales team members get CRM access, presentation software, and video conferencing tools. Marketing staff receive Adobe Creative Suite licenses and design software. IT support is available Monday-Friday 8 AM to 6 PM with emergency support for critical issues. Equipment refresh cycle is every 3 years or as needed for performance requirements. Personal use of company equipment is permitted within reasonable limits following the acceptable use policy.
+
+What are the data security and privacy requirements?
+All employees must complete annual cybersecurity training and pass the assessment with 90% or higher. Company data must never be stored on personal devices or cloud services not approved by IT. Two-factor authentication is required for all business applications including email, CRM, and file sharing systems. Passwords must be at least 12 characters with complexity requirements and changed every 90 days. Suspicious emails or security incidents must be reported to IT immediately. Personal devices accessing company email must have mobile device management (MDM) software installed. Data breach protocols require immediate notification to IT and management within 1 hour of discovery.
+
+WORKPLACE POLICIES AND PROCEDURES
+
+What is the company's diversity and inclusion policy?
+We are committed to maintaining a diverse and inclusive workplace free from discrimination and harassment. Our D&I committee meets monthly to review policies, plan events, and address concerns. Unconscious bias training is mandatory for all managers and available to all employees. We track diversity metrics in hiring, promotions, and retention with quarterly reports to leadership. Employee resource groups (ERGs) exist for various communities including women in tech, LGBTQ+ allies, and multicultural professionals. Zero tolerance policy exists for discrimination based on race, gender, age, religion, sexual orientation, or disability. Anonymous reporting is available through our ethics hotline.
+
+How does the company handle workplace conflicts and grievances?
+Initial conflicts should be addressed directly between parties when possible, with manager mediation if needed. Formal grievance procedures begin with written documentation submitted to HR within 30 days of the incident. HR investigates all complaints within 10 business days, interviewing relevant parties and reviewing evidence. Mediation services are available through our Employee Assistance Program for complex interpersonal issues. Appeals process allows employees to escalate decisions to the executive team within 15 days. Retaliation against employees filing good-faith complaints is strictly prohibited and subject to disciplinary action up to termination.
+
+LEAVE POLICIES AND BENEFITS
+
+What parental leave benefits are provided?
+New parents receive 12 weeks of paid parental leave regardless of gender, available within the first year after birth or adoption. Additional unpaid leave up to 6 months is available under FMLA guidelines. Gradual return-to-work schedules can be arranged for the first month back. Lactation support includes private rooms, refrigeration, and flexible pumping schedules. Adoption assistance provides up to $5,000 reimbursement for legal fees and expenses. Partners of birthing parents receive 6 weeks paid leave. All parental leave must be coordinated with HR at least 30 days in advance when possible.
+
+What other types of leave are available to employees?
+Medical leave follows FMLA guidelines with job protection for up to 12 weeks annually for serious health conditions. Short-term disability provides 60% salary replacement for 6 months, while long-term disability covers extended periods. Jury duty is fully paid with no limit on duration. Military leave provides differential pay to supplement military compensation. Personal leave of absence may be granted for exceptional circumstances with manager and HR approval. Sabbatical programs allow senior employees to take extended unpaid leave for personal development after 7 years of service. All leave requests require appropriate documentation and advance notice when possible.
